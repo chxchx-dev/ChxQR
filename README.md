@@ -1,11 +1,4 @@
-<pre align="center" role="img" aria-label="CHXCHX QR">
- ██████╗██╗  ██╗██╗  ██╗ ██████╗██╗  ██╗██╗  ██╗      ██████╗ ██████╗
-██╔════╝██║  ██║╚██╗██╔╝██╔════╝██║  ██║╚██╗██╔╝     ██╔═══██╗██╔══██╗
-██║     ███████║ ╚███╔╝ ██║     ███████║ ╚███╔╝█████╗██║   ██║██████╔╝
-██║     ██╔══██║ ██╔██╗ ██║     ██╔══██║ ██╔██╗╚════╝██║▄▄ ██║██╔══██╗
-╚██████╗██║  ██║██╔╝ ██╗╚██████╗██║  ██║██╔╝ ██╗     ╚██████╔╝██║  ██║
- ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝      ╚══▀▀═╝ ╚═╝  ╚═╝
-</pre>
+<h1 align="center">ChxQR</h1>
 
 <p align="center">
   Generador de códigos QR estáticos, personalizables y listos para descargar.
@@ -14,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/chxchx-dev/chxchx-qr/actions/workflows/ci.yml"><img src="https://github.com/chxchx-dev/chxchx-qr/actions/workflows/ci.yml/badge.svg?branch=main" alt="Estado de CI" /></a>
+  <a href="https://github.com/chxchx-dev/ChxQR/actions/workflows/ci.yml"><img src="https://github.com/chxchx-dev/ChxQR/actions/workflows/ci.yml/badge.svg?branch=main" alt="Estado de CI" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/licencia-MIT-blue.svg" alt="Licencia MIT" /></a>
   <img src="https://img.shields.io/badge/Node.js-24-339933?logo=node.js&logoColor=white" alt="Node.js 24 recomendado" />
   <img src="https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
@@ -28,7 +21,7 @@
   <a href="#contribuir">Contribuir</a>
 </p>
 
-**chxchx-qr** permite crear, validar, previsualizar y descargar códigos QR desde una aplicación web. El contenido se envía a la API que configures para generar el código; la API no guarda las solicitudes ni depende de un servicio QR externo.
+**ChxQR** permite crear, validar, previsualizar y descargar códigos QR desde una aplicación web. El contenido se envía a la API que configures para generar el código; la API no guarda las solicitudes ni depende de un servicio QR externo.
 
 También puedes instalar el motor `@chxchx/qr-core` desde archivos locales en proyectos de prueba. Ejecuta `npm run pack:local` y sigue la [guía del paquete](packages/qr-core/README.md); no se publica en npm.
 
@@ -65,8 +58,8 @@ También puedes elegir el formato y nombre de archivo, copiar el contenido QR, a
 ### Ejecutar localmente
 
 ```bash
-git clone https://github.com/chxchx-dev/chxchx-qr.git
-cd chxchx-qr
+git clone https://github.com/chxchx-dev/ChxQR.git
+cd ChxQR
 npm ci
 npm run dev
 ```
